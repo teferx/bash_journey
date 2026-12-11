@@ -47,3 +47,13 @@ Ctrl + _ : undo typing.
 what actions bush performs in which order
 
 1. concept as *redirections*.....
+2 c*command substitution*
+
+
+
+#### Command Substitution
+
+I liked this two references:
+- brief introduction: [https://bash.cyberciti.biz/guide/Command_substitution](https://bash.cyberciti.biz/guide/Command_substitution)
+- some deep features:  [gnu.org../manual/....Command-Subtitution](https://www.gnu.org/software/bash/manual/bash.html?utm_source=chatgpt.com#Command-Substitution)
+			[some_training_challenges](https://bash.cyberciti.biz/guide/Chapter_5_Challenges)
